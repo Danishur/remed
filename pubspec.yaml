@@ -1,0 +1,16 @@
+name: object_aset_game
+description: Tugas Pemrograman Berbasis Object - Object Aset Game
+version: 1.0.0
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
